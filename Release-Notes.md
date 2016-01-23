@@ -1,3 +1,10 @@
+## Version 0.4.0 (23.01.16)
+### Major Changes and Enhancements
+* `LoggerHolder` now has the member `loggerName` which is used as the source name for all logging statements; as a result, `PrintLogger`, `ConsoleLogger`, `HttpLogger` and `WinstonLogger` no longer require the source name as an instance variable and a single instance of these loggers will be used. However, when using `SLF4JLoggerFactory` still a single instance is used for each `LoggingHolder` due to the underlying architecture.
+* The new `FilterLogger` allows more fine-grained control over what is actually logged via `FilterLogger.filter`.
+* `MultiLogger` is a simple wrapper for sending a logging message to more than one backend.
+* Set `PrintLogger.printTimestamp = true` to enable timestamp logging for all `PrintLogger` instances.
+
 ## Version 0.3 (15.05.15)
 ### Major Changes and Enhancements
 #### Logger Configuration
