@@ -1,3 +1,11 @@
+## Version 0.5.0 (10.06.16)
+### Major Changes and Enhancements
+Slogging now supports SLF4J-style parameterized messages:
+```scala
+val obj = new SomeObject
+logger.debug("The new object is: {}.",obj)
+```
+
 ## Version 0.4.0 (23.01.16)
 ### Major Changes and Enhancements
 * `LoggerHolder` now has the member `loggerName` which is used as the source name for all logging statements; as a result, `PrintLogger`, `ConsoleLogger`, `HttpLogger` and `WinstonLogger` no longer require the source name as an instance variable and a single instance of these loggers will be used. However, when using `SLF4JLoggerFactory` still a single instance is used for each `LoggingHolder` due to the underlying architecture.
