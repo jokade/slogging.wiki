@@ -1,3 +1,10 @@
+## Version 0.5.1 (23.10.16)
+### Major Changes and Enhancements
+* [#18](https://github.com/jokade/slogging/pull/18): Agnostic HttpLogger
+
+### Solved Issues
+* [#17](https://github.com/jokade/slogging/pull/17): Fix HttpLoggers log method overloads
+
 ## Version 0.5.0 (10.06.16)
 ### Major Changes and Enhancements
 Slogging now supports SLF4J-style parameterized messages:
@@ -20,7 +27,7 @@ Configuration and activation of a specific LoggerFactory has changed since versi
 ```scala
 import slogging._
 
-// set logger fctory to be used
+// set logger factory to be used
 LoggerConfig.factory = PrintLoggerFactory()
 
 // set log level
