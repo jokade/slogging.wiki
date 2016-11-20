@@ -1,3 +1,6 @@
+## Version 0.5.2 (20.11.16)
+Published for Scala 2.11.8/2.12.0 and Scala.js 0.6.13; no modifications.
+
 ## Version 0.5.1 (23.10.16)
 ### Major Changes and Enhancements
 * [#18](https://github.com/jokade/slogging/pull/18): Agnostic HttpLogger
