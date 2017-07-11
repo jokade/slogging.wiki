@@ -1,3 +1,9 @@
+## Version 0.5.3 (11.07.17)
+Published for Scala 2.11.11/2.12.2 and Scala.js 0.6.18.
+### Minor Changes and Enhancements
+* [#25](https://github.com/jokade/slogging/issues/25): Add module support for winston backend
+
+
 ## Version 0.5.2 (20.11.16)
 Published for Scala 2.11.8/2.12.0 and Scala.js 0.6.13; no modifications.
 
