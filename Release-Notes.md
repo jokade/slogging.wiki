@@ -1,3 +1,15 @@
+## Version 0.6.0 (04.10.17)
+Published for Scala 2.11.11/2.12.2, Scala.js 0.6.19, and Scala Native 0.3.2.
+### Major Changes
+* [#28](https://github.com/jokade/slogging/issues/28): Add support for [Scala Native](http://www.scala-native.org)
+* [#29](https://github.com/jokade/slogging/issues/29): Simplify implementation of Loggers with LoggerTemplate
+* [#30](https://github.com/jokade/slogging/issues/30): Improve Configuration of PrintLogger
+* [#31](https://github.com/jokade/slogging/issues/31): Add TerminalLogger for Scala Native
+* [#32](https://github.com/jokade/slogging/issues/32): Add Support for syslog on Scala Native
+
+### Solved Issues
+* [#22](https://github.com/jokade/slogging/issues/22): HttpLoggerFactory should use content type application/json
+
 ## Version 0.5.3 (11.07.17)
 Published for Scala 2.11.11/2.12.2 and Scala.js 0.6.18.
 ### Minor Changes and Enhancements
