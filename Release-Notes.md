@@ -1,3 +1,8 @@
+## Version 0.6.1 (28.01.17)
+Published for Scala 2.11.12/2.12.2, Scala.js 0.6.19, and Scala Native 0.3.6.
+### New Features
+* add `GLibLoggerFactory` backend
+
 ## Version 0.6.0 (04.10.17)
 Published for Scala 2.11.11/2.12.2, Scala.js 0.6.19, and Scala Native 0.3.2.
 ### Major Changes
