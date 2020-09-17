@@ -1,4 +1,4 @@
-## Version 0.6.1 (28.01.17)
+## Version 0.6.2 (17.09.20)
 Published for Scala 2.12.x/2.13.x, Scala.js 1.0, and Scala Native 0.3.9/0.4.0-M2.
 
 ## Version 0.6.1 (28.01.17)
